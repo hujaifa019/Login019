@@ -11,8 +11,8 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
 # ============ CONFIGURATION ============
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
-BASE_URL = os.environ.get("BASE_URL", "https://your-app-name.onrender.com")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8606346167:AAFekHPvXf7OzYdQYq_d6YvT83CQHu7yelc")
+BASE_URL = os.environ.get("BASE_URL", "https://login019.onrender.com")
 
 # ============ DATABASE SETUP ============
 conn = sqlite3.connect('database.db', check_same_thread=False)
